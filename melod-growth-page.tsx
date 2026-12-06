@@ -354,7 +354,7 @@ function HomePage() {
             <h2 className="mt-8 text-3xl font-semibold sm:text-4xl lg:text-5xl">Ready to get more clients?</h2>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">Research. Strategy. Marketing. Growth — tell us about your business and we will build the plan to reach more of the right people.</p>
             <div className="mt-10 flex flex-wrap justify-center gap-3">
-              <a href="tel:+916000231639" className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.03] focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"><Phone className="h-4 w-4" /> +91 6000231639</a>
+              <a href="tel:+918402960082" className="inline-flex items-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-transform hover:scale-[1.03] focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"><Phone className="h-4 w-4" /> +91 8402960082</a>
               <a href="mailto:melodgrowth@gmail.com" className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 text-sm font-semibold text-foreground transition-colors hover:bg-secondary focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"><Mail className="h-4 w-4" /> melodgrowth@gmail.com</a>
             </div>
           </div>
@@ -368,7 +368,7 @@ function HomePage() {
             <p className="mt-5 text-sm font-medium text-foreground">We Help You Get More Clients</p>
             <p className="mt-1 text-sm text-muted-foreground">Research. Strategy. Marketing. Growth</p>
             <div className="mt-5 flex flex-col gap-2">
-              <a href="tel:+916000231639" className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"><Phone className="h-4 w-4" /> +91 6000231639</a>
+              <a href="tel:+918402960082" className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"><Phone className="h-4 w-4" /> +91 8402960082</a>
               <a href="mailto:melodgrowth@gmail.com" className="inline-flex items-center gap-2 text-sm text-muted-foreground transition-colors hover:text-foreground"><Mail className="h-4 w-4" /> melodgrowth@gmail.com</a>
             </div>
           </div>
